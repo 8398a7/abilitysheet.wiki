@@ -1,8 +1,8 @@
-|  | version |
-|:-----------|:------------:|
-| ruby       |     2.4.0     |
-| rails     |    5.1.1    |
-| nodejs       |     7.7.4     |
-| yarn         |      0.21.4      |
-| docker       |    17.03.0-ce    |
-| docker-compose    |   1.12.0    |
+|                | version    |
+|:---------------|:----------:|
+| ruby           | 2.4.1      |
+| rails          | 5.1.1      |
+| nodejs         | 8.0.0      |
+| yarn           | 0.24.5     |
+| docker         | 17.05.0-ce |
+| docker-compose | 1.12.0     |
