@@ -9,9 +9,10 @@ minikube addons enable ingress
 minikube dashboard
 ```
 
-次に必要なミドルウェアのコンテナを立てます。<br>
-nginxの設定に関しては各環境で異なる可能性が大きいです。<br>
-nip.ioベースで `minikube ip` で確認できるIPに修正してください<br>
+次に必要なミドルウェアのコンテナを立てます。
+
+nginxの設定に関しては各環境で異なる可能性が大きいです。  
+nip.ioベースで `minikube ip` で確認できるIPに修正してください。  
 また、 `nginx/secret.yaml` にSSL証明書の準備が必要です。
 
 ```bash
@@ -20,9 +21,9 @@ kubectl apply -f redis
 kubectl apply -f nginx
 ```
 
-準備が整ったらdbの準備を行っていきます。<br>
-1つずつ順番に実行してください。<br>
-`db-create.yaml` は初回のためimage pullに時間がかかります。<br>
+準備が整ったらdbの準備を行っていきます。  
+1つずつ順番に実行してください。  
+`db-create.yaml` は初回のためimage pullに時間がかかります。
 
 ```bash
 kubectl apply -f rails/secret.yaml
