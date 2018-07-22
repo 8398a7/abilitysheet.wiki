@@ -1,5 +1,3 @@
-# k8s README
-
 ## minikube
 
 最初にk8sクラスタの作成します。
