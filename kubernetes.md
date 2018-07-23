@@ -1,12 +1,14 @@
 ## minikube
 
-最初にk8sクラスタの作成します。
+最初にk8sクラスタの作成してnamespaceを作成します。
 
 ```bash
+cd kubernetes
 minikube start --vm-driver hyperkit
 minikube addons enable ingress
 # 状況監視
 minikube dashboard
+kubectl apply -f ns.yaml
 ```
 
 次に必要なミドルウェアのコンテナを立てます。
@@ -31,6 +33,7 @@ kubectl apply -f nginx
 cp rails/secret.yaml.sample secret.yaml
 cp rails/cm.yaml.sample cm.yaml
 kubectl apply -f rails/secret.yaml
+kubectl apply -f rails/cm.yaml
 kubectl apply -f rails/jobs/db-create.yaml
 kubectl apply -f rails/jobs/db-migrate.yaml
 kubectl apply -f rails/jobs/db-seed.yaml
