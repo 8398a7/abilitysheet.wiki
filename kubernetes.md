@@ -3,7 +3,7 @@
 最初にk8sクラスタの作成します。
 
 ```bash
-minikube start --vm-driver=hyperkit
+minikube start --vm-driver hyperkit
 minikube addons enable ingress
 # 状況監視
 minikube dashboard
