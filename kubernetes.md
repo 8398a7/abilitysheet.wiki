@@ -12,8 +12,10 @@ minikube dashboard
 次に必要なミドルウェアのコンテナを立てます。
 
 nginxの設定に関しては各環境で異なる可能性が大きいです。  
-nip.ioベースで `minikube ip` で確認できるIPに修正してください。  
-また、 `nginx/secret.yaml` にSSL証明書の準備が必要です。
+nip.ioベースで `minikube ip` で確認できるIPに修正してください。
+
+また、 `nginx/secret.yaml` にSSL証明書の準備をすると警告が出ずにアクセスができます。  
+SSL証明書の設定を行わなかった場合、 `Kubernetes Ingress Controller Fake Certificate` の証明書が使われます。
 
 ```bash
 kubectl apply -f postgres
@@ -26,6 +28,8 @@ kubectl apply -f nginx
 `db-create.yaml` は初回のためimage pullに時間がかかります。
 
 ```bash
+cp rails/secret.yaml.sample secret.yaml
+cp rails/cm.yaml.sample cm.yaml
 kubectl apply -f rails/secret.yaml
 kubectl apply -f rails/jobs/db-create.yaml
 kubectl apply -f rails/jobs/db-migrate.yaml
