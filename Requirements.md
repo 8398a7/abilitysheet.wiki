@@ -7,4 +7,4 @@
 | yarn           | 1.12.3     |
 | docker         | 18.06.1-ce |
 | docker-compose | 1.22.0     |
-| typescript     | 3.1.6      |
+| typescript     | 3.2.0      |
