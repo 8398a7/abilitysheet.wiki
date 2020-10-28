@@ -21,5 +21,6 @@
   - 既存のscoresのランプ情報だけ新しいバージョンのスコアとしてレコードを作る必要がある
     - `VersionUpJob.perform_later` をconsole podから実行
     - 普通に動かすとEvictedになって死ぬので強いノードプールを用意する（前回はn2-standard-2)、sidekiqのnodeSelectorの制約を外す
+    - 新しいバージョンのスコア件数と古いバージョンのスコア件数を比較して確認する `Score.where(version: new).count == Score.where(version: new-1)`
 - バージョン名登録
   - models/concerns/static.rbあたりに新しいバージョン名を数字と名前を登録する
