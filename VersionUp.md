@@ -3,6 +3,8 @@
 ## 作業履歴
 
 - [キャノンボール対応 #1045](https://github.com/8398a7/abilitysheet/issues/1045)
+- [HeroicVerse対応 #1340](https://github.com/8398a7/abilitysheet/issues/1340)
+- [BISTROVER対応 IIDX-135](https://839.atlassian.net/browse/IIDX-135)
 
 ## やること
 
