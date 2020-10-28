@@ -20,6 +20,6 @@
     - `IIDX_VERSION` の環境変数を1個上げる
   - 既存のscoresのランプ情報だけ新しいバージョンのスコアとしてレコードを作る必要がある
     - `VersionUpJob.perform_later` をconsole podから実行
-    - Evictedになって死ぬことがあるので注意
+    - 普通に動かすとEvictedになって死ぬので強いノードプールを用意する（前回はn2-standard-2)、sidekiqのnodeSelectorの制約を外す
 - バージョン名登録
   - models/concerns/static.rbあたりに新しいバージョン名を数字と名前を登録する
